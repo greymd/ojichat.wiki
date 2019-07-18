@@ -1,4 +1,6 @@
-#### おじさん文章ジェネレーター
+#### おじさん文章ジェネレーター (Created by [@3qgt](https://twitter.com/3qgt))
+
+
 https://oji.netlify.com/
 
 #### Gitpodを使って簡単に利用する
