@@ -1,10 +1,7 @@
-#### おじさん文章ジェネレーター (Created by [@3qgt](https://twitter.com/3qgt))
+### Dockerhub
+https://hub.docker.com/r/greymd/ojichat
 
-
-https://oji.netlify.com/
-
-#### Gitpodを使って簡単に利用する
-
+### Gitpod
 リンクを開くとojichatが利用できます。
 
 [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/greymd/ojichat)
