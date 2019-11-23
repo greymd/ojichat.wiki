@@ -11,8 +11,9 @@ https://hub.docker.com/r/greymd/ojichat
 ### おじさん文章ジェネレーター
 https://oji.netlify.com/
 
+### Ojichatrix
+https://github.com/greymd/ojichatrix
+
 ### OjiChat wasm
 https://syumai.github.io/ojichat-web/
 
-### Ojichatrix
-https://github.com/greymd/ojichatrix
