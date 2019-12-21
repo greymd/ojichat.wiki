@@ -1,5 +1,8 @@
 ojichat 関連のツールやサービスなど
 
+### グッズ: ojichat パーカー
+https://suzuri.jp/grethlen/2520459/zip-hoodie/s/black
+
 ### Gitpod
 リンクを開くとojichatが利用できます。
 
