@@ -6,7 +6,7 @@ MITライセンスとなりますため、必要に応じたライセンス表�
 2020/02/20 現在、実行の出力結果、ビルド済みバイナリなど本OSSにより二次的に得られた成果物については本OSSのメインコントリビューター(@greymd)個人としては利用範囲の制限はしていません。
 ご自身の責任のもとご利用ください。
 
-とはいえ、2次利用の成果物のユーザが認知できる個所にリポジトリへのリンク https://github.com/greymd/ojichat の記載のご協力があるとありがたいです。
+とはいえ、2次利用の成果物のユーザが認知できる個所にリポジトリへのリンク https://github.com/greymd/ojichat の記載のご協力があると、作者個人としては嬉しいです。
 
 ## ロゴ
 [ロゴ](https://raw.githubusercontent.com/wiki/greymd/ojichat/img/ojichat_logo.png)についてはソースコードとは別に、<a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/">クリエイティブ・コモンズ 表示 - 非営利 4.0 国際 ライセンス</a>の下に提供されています。
